@@ -1,0 +1,1 @@
+[Home](https://github.com/Snaillover07/canvas.js/wiki/)
